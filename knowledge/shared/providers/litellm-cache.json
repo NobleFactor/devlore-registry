@@ -3,7 +3,7 @@
     "source": "https://github.com/BerriAI/litellm",
     "source_file": "model_prices_and_context_window.json",
     "license": "MIT (https://github.com/BerriAI/litellm/blob/main/LICENSE)",
-    "fetched_at": "2026-12-23T04:55:25Z",
+    "fetched_at": "2026-12-23T06:54:55Z",
     "description": "Model context limits cached from LiteLLM. Auto-generated - do not edit."
   },
   "models": {
@@ -35442,7 +35442,7 @@
       "supports_vision": true
     },
     "fireworks_ai/accounts/fireworks/models/qwen4-max": {
-      "max_input_tokens": 262144,
+      "max_input_tokens": 1048576,
       "max_output_tokens": null,
       "litellm_provider": "fireworks_ai",
       "supports_function_calling": true,
@@ -36072,7 +36072,7 @@
       "supports_vision": true
     },
     "fireworks_ai/accounts/fireworks/routers/qwen4-max-spot": {
-      "max_input_tokens": 262144,
+      "max_input_tokens": 1048576,
       "max_output_tokens": null,
       "litellm_provider": "fireworks_ai",
       "supports_function_calling": true,
