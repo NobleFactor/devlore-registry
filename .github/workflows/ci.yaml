@@ -19,20 +19,31 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # The metrics come before noblefactor-engprod is checked out below, so that they count this repository alone.
       - uses: actions/setup-go@v5
         with:
           go-version: "1.24"
-
-      - name: Shell format check
-        run: |
-          go install mvdan.cc/sh/v3/cmd/shfmt@latest
-          shfmt -d -i 4 -ci scripts/
-
-      - name: Shell lint
-        run: |
-          shellcheck -x --severity=warning scripts/*
 
       - name: Code metrics
         run: |
           go install github.com/boyter/scc/v3@latest
           scc .
+
+      # The shell check, shfmt and shellcheck come from noblefactor-engprod, at develop, so this repository keeps no
+      # copy of the check and sets neither tool's version (NobleFactor/noblefactor-engprod#712). These are steps, not a
+      # call of its shell-lint.yml, since a called workflow is a check of another name, and the rulesets require this
+      # one. It checks every shell script git tracks, not only those in scripts/.
+      - name: Check out noblefactor-engprod
+        uses: actions/checkout@v6
+        with:
+          repository: NobleFactor/noblefactor-engprod
+          ref: develop
+          path: .base
+
+      - name: Install shfmt and shellcheck
+        run: .base/.github/scripts/Install-CITools.sh shfmt shellcheck
+
+      - name: Shell format & lint
+        env:
+          DECLARE_BASHSCRIPT_DIR: ${{ github.workspace }}/.base/Home/common/.local/bin
+        run: .base/.github/scripts/shell-lint.sh
