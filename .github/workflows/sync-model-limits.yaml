@@ -13,26 +13,59 @@ jobs:
     steps:
       - name: Generate app token
         id: app-token
-        uses: actions/create-github-app-token@v1
+        uses: actions/create-github-app-token@v3.3.0
         with:
-          app-id: ${{ secrets.NOBLEFACTOR_AUTOMATION_APP_ID }}
+          client-id: ${{ vars.ISSUE_TRACKING_CLIENT_ID }}
           private-key: ${{ secrets.NOBLEFACTOR_AUTOMATION_APP_PRIVATE_KEY }}
           owner: NobleFactor
           repositories: devlore-registry
 
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           token: ${{ steps.app-token.outputs.token }}
 
       - name: Sync model limits from LiteLLM
         run: ./scripts/Sync-ModelLimits
 
-      - name: Commit changes
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "chore: sync model limits from LiteLLM"
-          file_pattern: "knowledge/shared/providers/litellm-cache.json"
+      # develop accepts only pull requests, so this job's push to it failed (#111). It opens one and merges it, as
+      # update-indexes.yaml does. --admin passes the review, which nobody gives a generated file; a required check that
+      # fails still refuses the merge, since the app can't bypass this repository's own ruleset.
+      - name: Open the pull request and merge it
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          BASE: ${{ github.ref_name }}
+          CACHE: knowledge/shared/providers/litellm-cache.json
+        run: |
+          if git diff --quiet -- "${CACHE}"; then
+            echo "The model limits are up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          branch="feature/sync-model-limits-${GITHUB_RUN_ID}"
+          git switch --create "${branch}"
+          git commit --message "chore: sync model limits from LiteLLM" -- "${CACHE}"
+          git push origin "${branch}"
+          url="$(gh pr create --base "${BASE}" --head "${branch}" \
+            --title "chore: sync model limits from LiteLLM" \
+            --body "Refreshed by [this run of Sync model limits](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}).")"
+          echo "Opened ${url}"
+
+          # GitHub refuses the merge until the required checks pass, which takes about a minute. An attempt that reports
+          # a failure may still have merged, so the pull request's state decides.
+          for attempt in {1..20}; do
+            if gh pr merge "${url}" --squash --admin --delete-branch ||
+              [ "$(gh pr view "${url}" --json state --jq .state)" = MERGED ]; then
+              echo "Merged ${url}"
+              exit 0
+            fi
+            echo "Attempt ${attempt} was refused. Trying again in 15 seconds."
+            sleep 15
+          done
+          echo "::error::${url} is still open after five minutes. Its checks say why."
+          exit 1
 
       # The steps a job that signs in with NobleFactor's GitHub App ends with (noblefactor-engprod#613). When the job
       # fails, they check the App's token at once, and that it reaches every repository TOKEN_CHECK_TARGETS names: a bad
