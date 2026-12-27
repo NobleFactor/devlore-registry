@@ -3,7 +3,7 @@
     "source": "https://github.com/BerriAI/litellm",
     "source_file": "model_prices_and_context_window.json",
     "license": "MIT (https://github.com/BerriAI/litellm/blob/main/LICENSE)",
-    "fetched_at": "2026-12-23T06:54:55Z",
+    "fetched_at": "2026-12-27T05:09:21Z",
     "description": "Model context limits cached from LiteLLM. Auto-generated - do not edit."
   },
   "models": {
@@ -104,6 +104,20 @@
       "litellm_provider": "abliteration",
       "supports_function_calling": true,
       "supports_vision": false
+    },
+    "abliteration/abliterated-model-large-flash-v2": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 262144,
+      "litellm_provider": "abliteration",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "abliteration/arlen-1": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 1048576,
+      "litellm_provider": "abliteration",
+      "supports_function_calling": true,
+      "supports_vision": true
     },
     "abliteration/abliterated-model-large-flash": {
       "max_input_tokens": 1048576,
@@ -4909,21 +4923,21 @@
     },
     "coralbricks/deepseek-v4.1-flash-fast": {
       "max_input_tokens": 1048576,
-      "max_output_tokens": 1048576,
+      "max_output_tokens": 393216,
       "litellm_provider": "coralbricks",
       "supports_function_calling": true,
       "supports_vision": true
     },
     "coralbricks/deepseek-v4.1-flash-fast-fp4": {
       "max_input_tokens": 1048576,
-      "max_output_tokens": 1048576,
+      "max_output_tokens": 393216,
       "litellm_provider": "coralbricks",
       "supports_function_calling": true,
       "supports_vision": true
     },
     "coralbricks/deepseek-v4.1-flash": {
       "max_input_tokens": 1048576,
-      "max_output_tokens": 1048576,
+      "max_output_tokens": 393216,
       "litellm_provider": "coralbricks",
       "supports_function_calling": true,
       "supports_vision": true
@@ -4955,6 +4969,69 @@
       "litellm_provider": "deepseek",
       "supports_function_calling": false,
       "supports_vision": false
+    },
+    "cysuo/deepseek-v4-flash-0731": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 393216,
+      "litellm_provider": "cysuo",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "cysuo/deepseek-v4-pro-0813": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 393216,
+      "litellm_provider": "cysuo",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "cysuo/deepseek-v4.1-flash": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 393216,
+      "litellm_provider": "cysuo",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "cysuo/deepseek-v4.1-flash-1017": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 393216,
+      "litellm_provider": "cysuo",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "cysuo/ernie-5.5-flash-preview": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 1000000,
+      "litellm_provider": "cysuo",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "cysuo/glm-5.1": {
+      "max_input_tokens": 200000,
+      "max_output_tokens": 131072,
+      "litellm_provider": "cysuo",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "cysuo/glm-5.2": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 131072,
+      "litellm_provider": "cysuo",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "cysuo/glm-5.3": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "cysuo",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "cysuo/glm-5.3-flash": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 131072,
+      "litellm_provider": "cysuo",
+      "supports_function_calling": true,
+      "supports_vision": true
     },
     "dashscope/deepseek-v4-flash": {
       "max_input_tokens": 1000000,
@@ -10703,6 +10780,188 @@
       "supports_function_calling": true,
       "supports_vision": true
     },
+    "coreweave/MiniMaxAI/MiniMax-M3": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "coreweave/Qwen/Qwen3.6-35B-A3B": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "coreweave/Qwen/Qwen3.8-27B": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "coreweave/Qwen/Qwen4-35B-A3B": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "coreweave/deepseek-ai/DeepSeek-V3.1": {
+      "max_input_tokens": 161000,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "coreweave/deepseek-ai/DeepSeek-V4-Flash-0731": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "coreweave/deepseek-ai/DeepSeek-V4-Pro-0813": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "coreweave/deepseek-ai/DeepSeek-V4.1-Flash": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "coreweave/google/gemma-4-26B-A4B-it": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "coreweave/google/gemma-4-31B-it": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "coreweave/ibm-granite/granite-4.2-8b": {
+      "max_input_tokens": 131072,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "coreweave/meta-llama/Llama-3.1-8B-Instruct": {
+      "max_input_tokens": 131072,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "coreweave/meta-llama/Llama-3.3-70B-Instruct": {
+      "max_input_tokens": 128000,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "coreweave/moonshotai/Kimi-K2.6": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "coreweave/moonshotai/Kimi-K2.7-Code": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "coreweave/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "coreweave/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "coreweave/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "coreweave/openai/gpt-oss-120b": {
+      "max_input_tokens": 131072,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "coreweave/openai/gpt-oss-20b": {
+      "max_input_tokens": 131072,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "coreweave/reflection/Beam-1.0-501B-A23B": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "coreweave/zai-org/GLM-5.2": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "coreweave/zai-org/GLM-5.3": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "coreweave/zai-org/GLM-5.3-Flash": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "coreweave",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
     "crusoe/deepseek-ai/DeepSeek-R1-0528": {
       "max_input_tokens": 163840,
       "max_output_tokens": 163840,
@@ -10876,7 +11135,7 @@
       "max_output_tokens": 1048576,
       "litellm_provider": "inferenceapis",
       "supports_function_calling": true,
-      "supports_vision": false
+      "supports_vision": true
     },
     "inferenceapis/deepseek-chat": {
       "max_input_tokens": 1048576,
@@ -10890,7 +11149,7 @@
       "max_output_tokens": 1048576,
       "litellm_provider": "inferenceapis",
       "supports_function_calling": true,
-      "supports_vision": false
+      "supports_vision": true
     },
     "inferenceapis/deepseek-reasoner": {
       "max_input_tokens": 1048576,
@@ -10925,7 +11184,7 @@
       "max_output_tokens": 1048576,
       "litellm_provider": "inferenceapis",
       "supports_function_calling": true,
-      "supports_vision": false
+      "supports_vision": true
     },
     "inferenceapis/glm-5.3": {
       "max_input_tokens": 1048575,
@@ -11670,14 +11929,14 @@
       "supports_vision": false
     },
     "mistral/codestral-2508": {
-      "max_input_tokens": 128000,
+      "max_input_tokens": 256000,
       "max_output_tokens": 128000,
       "litellm_provider": "mistral",
       "supports_function_calling": true,
       "supports_vision": false
     },
     "mistral/codestral-latest": {
-      "max_input_tokens": 128000,
+      "max_input_tokens": 256000,
       "max_output_tokens": 128000,
       "litellm_provider": "mistral",
       "supports_function_calling": true,
@@ -11726,14 +11985,14 @@
       "supports_vision": true
     },
     "mistral/ministral-3b-2512": {
-      "max_input_tokens": 262144,
+      "max_input_tokens": 131072,
       "max_output_tokens": 131072,
       "litellm_provider": "mistral",
       "supports_function_calling": true,
       "supports_vision": true
     },
     "mistral/ministral-3b-latest": {
-      "max_input_tokens": 262144,
+      "max_input_tokens": 131072,
       "max_output_tokens": 131072,
       "litellm_provider": "mistral",
       "supports_function_calling": true,
@@ -11867,14 +12126,14 @@
     },
     "mistral/mistral-large-4": {
       "max_input_tokens": 1048576,
-      "max_output_tokens": 1048576,
+      "max_output_tokens": 262144,
       "litellm_provider": "mistral",
       "supports_function_calling": true,
       "supports_vision": true
     },
     "mistral/mistral-large-4-0": {
       "max_input_tokens": 1048576,
-      "max_output_tokens": 1048576,
+      "max_output_tokens": 262144,
       "litellm_provider": "mistral",
       "supports_function_calling": true,
       "supports_vision": true
@@ -11909,7 +12168,7 @@
     },
     "mistral/mistral-large-latest": {
       "max_input_tokens": 1048576,
-      "max_output_tokens": 1048576,
+      "max_output_tokens": 262144,
       "litellm_provider": "mistral",
       "supports_function_calling": true,
       "supports_vision": true
@@ -12612,7 +12871,7 @@
       "max_output_tokens": null,
       "litellm_provider": "nebius",
       "supports_function_calling": true,
-      "supports_vision": false
+      "supports_vision": true
     },
     "nebius/zai-org/GLM-5.3": {
       "max_input_tokens": 1048576,
@@ -13202,6 +13461,62 @@
       "supports_function_calling": true,
       "supports_vision": false
     },
+    "ollama/deepseek-v4-pro": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "ollama",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "ollama/deepseek-v4-pro:cloud": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "ollama",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "ollama/deepseek-v4.1-flash": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "ollama",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "ollama/deepseek-v4.1-flash:cloud": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "ollama",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "ollama/glm-5.3-flash": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "ollama",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "ollama/glm-5.3-flash:cloud": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "ollama",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "ollama/glm-5.4": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 128000,
+      "litellm_provider": "ollama",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "ollama/glm-5.4:cloud": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 128000,
+      "litellm_provider": "ollama",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
     "ollama/gpt-oss:120b-cloud": {
       "max_input_tokens": 131072,
       "max_output_tokens": 131072,
@@ -13222,6 +13537,20 @@
       "litellm_provider": "ollama",
       "supports_function_calling": true,
       "supports_vision": false
+    },
+    "ollama/kimi-k3.1-pro": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "ollama",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "ollama/kimi-k3.1-pro:cloud": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "ollama",
+      "supports_function_calling": true,
+      "supports_vision": true
     },
     "ollama/llama2": {
       "max_input_tokens": 4096,
@@ -13348,6 +13677,76 @@
       "litellm_provider": "ollama",
       "supports_function_calling": false,
       "supports_vision": false
+    },
+    "ollama_chat/deepseek-v4-pro": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "ollama_chat",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "ollama_chat/deepseek-v4-pro:cloud": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "ollama_chat",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "ollama_chat/deepseek-v4.1-flash": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "ollama_chat",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "ollama_chat/deepseek-v4.1-flash:cloud": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "ollama_chat",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "ollama_chat/glm-5.3-flash": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "ollama_chat",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "ollama_chat/glm-5.3-flash:cloud": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "ollama_chat",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "ollama_chat/glm-5.4": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 128000,
+      "litellm_provider": "ollama_chat",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "ollama_chat/glm-5.4:cloud": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 128000,
+      "litellm_provider": "ollama_chat",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "ollama_chat/kimi-k3.1-pro": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "ollama_chat",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "ollama_chat/kimi-k3.1-pro:cloud": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": null,
+      "litellm_provider": "ollama_chat",
+      "supports_function_calling": true,
+      "supports_vision": true
     },
     "omni-moderation-2024-09-26": {
       "max_input_tokens": 32768,
@@ -16920,14 +17319,14 @@
       "supports_vision": false
     },
     "wandb/openai/gpt-oss-120b": {
-      "max_input_tokens": 131000,
+      "max_input_tokens": 131072,
       "max_output_tokens": 131072,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
       "supports_vision": false
     },
     "wandb/openai/gpt-oss-20b": {
-      "max_input_tokens": 131000,
+      "max_input_tokens": 131072,
       "max_output_tokens": 131072,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
@@ -16941,14 +17340,14 @@
       "supports_vision": true
     },
     "wandb/meta-llama/Llama-3.1-8B-Instruct": {
-      "max_input_tokens": 128000,
+      "max_input_tokens": 131072,
       "max_output_tokens": 128000,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
       "supports_vision": false
     },
     "wandb/deepseek-ai/DeepSeek-V3.1": {
-      "max_input_tokens": 128000,
+      "max_input_tokens": 161000,
       "max_output_tokens": 128000,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
@@ -22023,7 +22422,7 @@
       "supports_vision": false
     },
     "wandb/deepseek-ai/DeepSeek-V4-Flash-0731": {
-      "max_input_tokens": 262000,
+      "max_input_tokens": 262144,
       "max_output_tokens": 262144,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
@@ -22037,7 +22436,7 @@
       "supports_vision": false
     },
     "wandb/google/gemma-4-31B-it": {
-      "max_input_tokens": 262000,
+      "max_input_tokens": 262144,
       "max_output_tokens": 262144,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
@@ -22065,35 +22464,35 @@
       "supports_vision": false
     },
     "wandb/MiniMaxAI/MiniMax-M3": {
-      "max_input_tokens": 262000,
+      "max_input_tokens": 262144,
       "max_output_tokens": 262144,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
       "supports_vision": true
     },
     "wandb/moonshotai/Kimi-K2.7-Code": {
-      "max_input_tokens": 262000,
+      "max_input_tokens": 262144,
       "max_output_tokens": 262144,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
       "supports_vision": true
     },
     "wandb/moonshotai/Kimi-K2.6": {
-      "max_input_tokens": 262000,
+      "max_input_tokens": 262144,
       "max_output_tokens": 262144,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
       "supports_vision": true
     },
     "wandb/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B": {
-      "max_input_tokens": 262000,
+      "max_input_tokens": 262144,
       "max_output_tokens": 262144,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
       "supports_vision": false
     },
     "wandb/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B": {
-      "max_input_tokens": 262000,
+      "max_input_tokens": 262144,
       "max_output_tokens": 262144,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
@@ -22107,14 +22506,14 @@
       "supports_vision": false
     },
     "wandb/Qwen/Qwen3.8-27B": {
-      "max_input_tokens": 262000,
+      "max_input_tokens": 262144,
       "max_output_tokens": 262144,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
       "supports_vision": true
     },
     "wandb/Qwen/Qwen3.6-35B-A3B": {
-      "max_input_tokens": 262000,
+      "max_input_tokens": 262144,
       "max_output_tokens": 262144,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
@@ -22142,21 +22541,21 @@
       "supports_vision": false
     },
     "wandb/deepseek-ai/DeepSeek-V4-Pro-0813": {
-      "max_input_tokens": 1049000,
+      "max_input_tokens": 1048576,
       "max_output_tokens": null,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
       "supports_vision": false
     },
     "wandb/ibm-granite/granite-4.2-8b": {
-      "max_input_tokens": 131000,
+      "max_input_tokens": 131072,
       "max_output_tokens": null,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
       "supports_vision": false
     },
     "wandb/zai-org/GLM-5.2": {
-      "max_input_tokens": 262000,
+      "max_input_tokens": 1048576,
       "max_output_tokens": 262144,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
@@ -22779,14 +23178,14 @@
       "supports_vision": true
     },
     "mistral/mistral-code-latest": {
-      "max_input_tokens": 128000,
+      "max_input_tokens": 256000,
       "max_output_tokens": 128000,
       "litellm_provider": "mistral",
       "supports_function_calling": true,
       "supports_vision": false
     },
     "mistral/mistral-code-fim-latest": {
-      "max_input_tokens": 128000,
+      "max_input_tokens": 256000,
       "max_output_tokens": 128000,
       "litellm_provider": "mistral",
       "supports_function_calling": true,
@@ -24921,21 +25320,21 @@
       "supports_vision": false
     },
     "wandb/deepseek-ai/DeepSeek-V4.1-Flash": {
-      "max_input_tokens": 1049000,
+      "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
       "supports_vision": true
     },
     "wandb/google/gemma-4-26B-A4B-it": {
-      "max_input_tokens": 262000,
+      "max_input_tokens": 262144,
       "max_output_tokens": 262144,
       "litellm_provider": "wandb",
       "supports_function_calling": true,
       "supports_vision": true
     },
     "wandb/zai-org/GLM-5.3-Flash": {
-      "max_input_tokens": 1049000,
+      "max_input_tokens": 1048576,
       "max_output_tokens": null,
       "litellm_provider": "wandb",
       "supports_function_calling": true,
@@ -26293,7 +26692,7 @@
       "supports_vision": true
     },
     "wandb/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B": {
-      "max_input_tokens": 1049000,
+      "max_input_tokens": 1048576,
       "max_output_tokens": 943718,
       "litellm_provider": "wandb",
       "supports_function_calling": true,
@@ -26397,13 +26796,6 @@
       "supports_function_calling": true,
       "supports_vision": true
     },
-    "fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1017-us": {
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 393216,
-      "litellm_provider": "fireworks_ai",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
     "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us": {
       "max_input_tokens": 1048576,
       "max_output_tokens": 393216,
@@ -26412,14 +26804,14 @@
       "supports_vision": true
     },
     "wandb/reflection/Beam-1.0-501B-A23B": {
-      "max_input_tokens": 1049000,
+      "max_input_tokens": 1048576,
       "max_output_tokens": null,
       "litellm_provider": "wandb",
       "supports_function_calling": true,
       "supports_vision": false
     },
     "wandb/zai-org/GLM-5.3": {
-      "max_input_tokens": 1049000,
+      "max_input_tokens": 1048576,
       "max_output_tokens": null,
       "litellm_provider": "wandb",
       "supports_function_calling": true,
@@ -26429,146 +26821,6 @@
       "max_input_tokens": 256000,
       "max_output_tokens": 64000,
       "litellm_provider": "azure_ai",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/grok-4.7": {
-      "max_input_tokens": 500000,
-      "max_output_tokens": 500000,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/gpt-6-luna": {
-      "max_input_tokens": 922000,
-      "max_output_tokens": 128000,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/gpt-5.6-luna": {
-      "max_input_tokens": 922000,
-      "max_output_tokens": 128000,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/claude-haiku-5-5": {
-      "max_input_tokens": 1000000,
-      "max_output_tokens": 128000,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/gemini-4-argon": {
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/glm-5.3-flash": {
-      "max_input_tokens": 1000000,
-      "max_output_tokens": 131072,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/glm-5.3": {
-      "max_input_tokens": 1000000,
-      "max_output_tokens": 131072,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": false
-    },
-    "opencode_go/kimi-k3.1-pro": {
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 1048576,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/kimi-k3": {
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 1048576,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/deepseek-v4.1-flash": {
-      "max_input_tokens": 1000000,
-      "max_output_tokens": 384000,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/deepseek-v4-pro": {
-      "max_input_tokens": 1000000,
-      "max_output_tokens": 384000,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": false
-    },
-    "opencode_go/mimo-v2.6-flash": {
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 131072,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/mimo-v2.6-pro": {
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 131072,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/minimax-m3.1-flash": {
-      "max_input_tokens": 1000000,
-      "max_output_tokens": 524288,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/minimax-m3": {
-      "max_input_tokens": 1000000,
-      "max_output_tokens": 131072,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/muse-spark-1.3-contributor": {
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 131072,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/muse-spark-1.2-contributor": {
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 131072,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/qwen3.8-max": {
-      "max_input_tokens": 1000000,
-      "max_output_tokens": 131072,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/qwen3.8-flash": {
-      "max_input_tokens": 1000000,
-      "max_output_tokens": 131072,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/qwen3.7-plus": {
-      "max_input_tokens": 1000000,
-      "max_output_tokens": 65536,
-      "litellm_provider": "opencode_go",
       "supports_function_calling": true,
       "supports_vision": true
     },
@@ -26716,6 +26968,62 @@
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
       "litellm_provider": "github_copilot",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "oathbreaker/oathbreaker-glm-5.3": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 32768,
+      "litellm_provider": "oathbreaker",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "oathbreaker/oathbreaker-glm-5.4": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 32768,
+      "litellm_provider": "oathbreaker",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "oathbreaker/oathbreaker-glm-5.3-flash": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 32768,
+      "litellm_provider": "oathbreaker",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "oathbreaker/oathbreaker-deepseek-v4.1-flash": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 32768,
+      "litellm_provider": "oathbreaker",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "oathbreaker/oathbreaker-deepseek-v4.1-flash-1214": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 32768,
+      "litellm_provider": "oathbreaker",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "oathbreaker/oathbreaker-deepseek-v4.1-flash-fast": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 32768,
+      "litellm_provider": "oathbreaker",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "oathbreaker/oathbreaker-kimi-k3.1-pro": {
+      "max_input_tokens": 524288,
+      "max_output_tokens": 24576,
+      "litellm_provider": "oathbreaker",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "oathbreaker/oathbreaker-qwen4-35b-a3b": {
+      "max_input_tokens": 524288,
+      "max_output_tokens": 24576,
+      "litellm_provider": "oathbreaker",
       "supports_function_calling": true,
       "supports_vision": true
     },
@@ -27626,7 +27934,7 @@
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
       "litellm_provider": "fireworks_ai",
-      "supports_function_calling": false,
+      "supports_function_calling": true,
       "supports_vision": true
     },
     "baseten/decision-models/baseten-joey-2b-latest": {
@@ -27748,6 +28056,20 @@
       "supports_function_calling": true,
       "supports_vision": false
     },
+    "empiriolabs/ernie-5-5-flash-preview": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 1048576,
+      "litellm_provider": "empiriolabs",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "empiriolabs/ernie-light-dt-1-0": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "litellm_provider": "empiriolabs",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
     "empiriolabs/deepseek-v4-pro-0813": {
       "max_input_tokens": 1000000,
       "max_output_tokens": 393216,
@@ -27777,6 +28099,13 @@
       "supports_vision": false
     },
     "empiriolabs/fugu-max": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 131072,
+      "litellm_provider": "empiriolabs",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "empiriolabs/fugu-max-v2-0": {
       "max_input_tokens": 1000000,
       "max_output_tokens": 131072,
       "litellm_provider": "empiriolabs",
@@ -27982,6 +28311,13 @@
     "empiriolabs/muse-ember-1-1": {
       "max_input_tokens": 1048576,
       "max_output_tokens": 524288,
+      "litellm_provider": "empiriolabs",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "empiriolabs/muse-glimmer-1-5-30b": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 32768,
       "litellm_provider": "empiriolabs",
       "supports_function_calling": true,
       "supports_vision": true
@@ -28371,13 +28707,6 @@
       "supports_function_calling": true,
       "supports_vision": true
     },
-    "empiriolabs/step-5-preview": {
-      "max_input_tokens": 1024000,
-      "max_output_tokens": 64000,
-      "litellm_provider": "empiriolabs",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
     "empiriolabs/stepaudio-2-5-chat": {
       "max_input_tokens": 262144,
       "max_output_tokens": 131072,
@@ -28412,6 +28741,13 @@
       "litellm_provider": "empiriolabs",
       "supports_function_calling": false,
       "supports_vision": false
+    },
+    "empiriolabs/unlimited-svg": {
+      "max_input_tokens": 32768,
+      "max_output_tokens": 32768,
+      "litellm_provider": "empiriolabs",
+      "supports_function_calling": false,
+      "supports_vision": true
     },
     "wally/glm-5.3-flash": {
       "max_input_tokens": 1048567,
@@ -29443,7 +29779,7 @@
       "supports_vision": true
     },
     "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
-      "max_input_tokens": 1049000,
+      "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
       "litellm_provider": "wandb",
       "supports_function_calling": false,
@@ -32830,6 +33166,13 @@
       "supports_function_calling": true,
       "supports_vision": true
     },
+    "in.anthropic.claude-haiku-4-5-20251001-v1:0": {
+      "max_input_tokens": 200000,
+      "max_output_tokens": 64000,
+      "litellm_provider": "bedrock",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
     "in.openai.gpt-5.6-luna": {
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
@@ -35476,10 +35819,24 @@
       "supports_function_calling": true,
       "supports_vision": true
     },
+    "huawei_maas/deepseek-v4.1-flash-1214": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 384000,
+      "litellm_provider": "huawei_maas",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
     "huawei_maas/deepseek-v4.1-flash": {
       "max_input_tokens": 1000000,
       "max_output_tokens": 384000,
       "litellm_provider": "huawei_maas",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "lyceum/z-ai/glm-5.4": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "litellm_provider": "lyceum",
       "supports_function_calling": true,
       "supports_vision": true
     },
@@ -36099,62 +36456,6 @@
       "supports_function_calling": true,
       "supports_vision": true
     },
-    "opencode_go/glm-5.4": {
-      "max_input_tokens": 1000000,
-      "max_output_tokens": 131072,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/hy4": {
-      "max_input_tokens": 983040,
-      "max_output_tokens": 65536,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/hy4-flash": {
-      "max_input_tokens": 983040,
-      "max_output_tokens": 65536,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/longcat-2.5": {
-      "max_input_tokens": 1000000,
-      "max_output_tokens": 262144,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/minimax-m4": {
-      "max_input_tokens": 1000000,
-      "max_output_tokens": 262144,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/subq-savant-1.4-free": {
-      "max_input_tokens": 4194304,
-      "max_output_tokens": 4194304,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/step-5": {
-      "max_input_tokens": 1000000,
-      "max_output_tokens": 65536,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
-    "opencode_go/qwen4-max": {
-      "max_input_tokens": 1000000,
-      "max_output_tokens": 262144,
-      "litellm_provider": "opencode_go",
-      "supports_function_calling": true,
-      "supports_vision": true
-    },
     "gemini/gemini-transcribe-1": {
       "max_input_tokens": 1048576,
       "max_output_tokens": 262144,
@@ -36457,7 +36758,7 @@
       "supports_vision": true
     },
     "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
-      "max_input_tokens": 1049000,
+      "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
       "litellm_provider": "wandb",
       "supports_function_calling": true,
@@ -36474,7 +36775,7 @@
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
       "litellm_provider": "fireworks_ai",
-      "supports_function_calling": false,
+      "supports_function_calling": true,
       "supports_vision": true
     },
     "gpt-6.3-astra-law": {
@@ -36592,7 +36893,7 @@
     "in.anthropic.claude-sonnet-5-6": {
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
-      "litellm_provider": "bedrock_converse",
+      "litellm_provider": "bedrock",
       "supports_function_calling": true,
       "supports_vision": true
     },
@@ -36722,10 +37023,1088 @@
       "supports_function_calling": true,
       "supports_vision": true
     },
-    "mistral/deepseek-v4-1-flash-1214": {
+    "vertex_ai/gemini-helium-cyber-permissive": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 1048576,
+      "litellm_provider": "vertex_ai",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/beam-contributor": {
       "max_input_tokens": 1048576,
       "max_output_tokens": 131072,
-      "litellm_provider": "mistral",
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "opencode_go/claude-haiku-5-5": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/deepseek-v4-pro": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 384000,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "opencode_go/deepseek-v4.1-flash": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 384000,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/deepseek-v4.1-flash-fast": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 384000,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/gemini-4-argon": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/gemini-decision-1": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": false,
+      "supports_vision": true
+    },
+    "opencode_go/gemini-decision-2": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": false,
+      "supports_vision": true
+    },
+    "opencode_go/gemini-embedding-2": {
+      "max_input_tokens": 8192,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode_go/glm-5.3": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "opencode_go/glm-5.3-fast": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "opencode_go/glm-5.3-flash": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/glm-5.4": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/gpt-5.6-luna": {
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/gpt-6-luna": {
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/gpt-6-luna-decision": {
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": false,
+      "supports_vision": true
+    },
+    "opencode_go/grok-4.7": {
+      "max_input_tokens": 500000,
+      "max_output_tokens": 500000,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/hy4": {
+      "max_input_tokens": 983040,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/hy4-flash": {
+      "max_input_tokens": 983040,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/iceman-contributor-free": {
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "opencode_go/jev-1.14": {
+      "max_input_tokens": 64000,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": false,
+      "supports_vision": true
+    },
+    "opencode_go/jev-1.16": {
+      "max_input_tokens": 64000,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": false,
+      "supports_vision": true
+    },
+    "opencode_go/kimi-k3": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 1048576,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/kimi-k3.1-pro": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 1048576,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/kimi-k3.1-pro-fast": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 1048576,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/longcat-2.5": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 262144,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/mimo-v2.6-flash": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/mimo-v2.6-pro": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/minimax-m3": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/minimax-m3.1-flash": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 524288,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/minimax-m4": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 262144,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/muse-ember-1.1": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 270000,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/qwen3-embedding-8b": {
+      "max_input_tokens": 32768,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode_go/qwen3.7-plus": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/qwen3.8-flash": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/qwen3.8-max": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/qwen4-max": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 262144,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/step-5": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/subq-savant-1.4-free": {
+      "max_input_tokens": 4194304,
+      "max_output_tokens": 4194304,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode_go/text-embedding-3-small": {
+      "max_input_tokens": 8192,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/amazon-ergo-1.0": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "opencode/bge-m3": {
+      "max_input_tokens": 8192,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/big-pickle": {
+      "max_input_tokens": 160000,
+      "max_output_tokens": 32000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "opencode/claude-fable-5": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/claude-fable-5-1": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/claude-fable-5-2": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/claude-haiku-4-5": {
+      "max_input_tokens": 200000,
+      "max_output_tokens": 64000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/claude-haiku-5-5": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/claude-opus-4-5": {
+      "max_input_tokens": 200000,
+      "max_output_tokens": 64000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/claude-opus-4-6": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/claude-opus-4-7": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/claude-opus-4-8": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/claude-opus-5": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/claude-opus-5-5": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/claude-opus-5-6": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/claude-sonnet-4-6": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/claude-sonnet-5": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/claude-sonnet-5-5": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/claude-sonnet-5-6": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/codestral-embed": {
+      "max_input_tokens": 8192,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/cohere-embed-v5-fast": {
+      "max_input_tokens": 128000,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/cohere-embed-v5-pro": {
+      "max_input_tokens": 128000,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/deepseek-v4-pro": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 384000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "opencode/deepseek-v4.1-flash": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 384000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/deepseek-v4.1-flash-fast": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 384000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/deepseek-v4.1-flash-free": {
+      "max_input_tokens": 200000,
+      "max_output_tokens": 32000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/deepseek-v4.1-flash-ultra-fast": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 384000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/flint-v1.1-free": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": 262144,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "opencode/gemini-3.5-flash": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gemini-3.5-flash-lite": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gemini-3.6-flash": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gemini-3.7-flash": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gemini-3.8-flash": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gemini-3.8-flash-lite-tts": {
+      "max_input_tokens": 8192,
+      "max_output_tokens": 16384,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/gemini-3.8-flash-tts": {
+      "max_input_tokens": 8192,
+      "max_output_tokens": 16384,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/gemini-4-argon": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gemini-4-carbon": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gemini-4-hydrogen": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gemini-4-neon": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gemini-embedding-001": {
+      "max_input_tokens": 2048,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/gemini-embedding-2": {
+      "max_input_tokens": 8192,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/gemini-helium": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gemini-transcribe-1": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 262144,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/glm-5.3": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "opencode/glm-5.3-fast": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "opencode/glm-5.3-flash": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5": {
+      "max_input_tokens": 272000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5-codex": {
+      "max_input_tokens": 272000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5.1": {
+      "max_input_tokens": 272000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5.1-codex": {
+      "max_input_tokens": 272000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5.1-codex-max": {
+      "max_input_tokens": 272000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5.1-codex-mini": {
+      "max_input_tokens": 272000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5.2": {
+      "max_input_tokens": 272000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5.2-codex": {
+      "max_input_tokens": 272000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5.3-codex": {
+      "max_input_tokens": 272000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5.3-codex-spark": {
+      "max_input_tokens": 128000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "opencode/gpt-5.4": {
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5.4-mini": {
+      "max_input_tokens": 272000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5.4-nano": {
+      "max_input_tokens": 272000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5.4-pro": {
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5.5": {
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5.5-pro": {
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5.6-luna": {
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5.6-sol": {
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-5.6-terra": {
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-6-astra": {
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-6-luna": {
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-6-sol": {
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-6.1-sol": {
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-6.2-astra": {
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-6.2-sol": {
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/gpt-6.3-astra": {
+      "max_input_tokens": 922000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/grok-4.5": {
+      "max_input_tokens": 500000,
+      "max_output_tokens": 500000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/grok-4.6": {
+      "max_input_tokens": 500000,
+      "max_output_tokens": 500000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/grok-4.7": {
+      "max_input_tokens": 500000,
+      "max_output_tokens": 500000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/grok-build-0.1": {
+      "max_input_tokens": 256000,
+      "max_output_tokens": 256000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/grok-voice-tts-1.0": {
+      "max_input_tokens": 60000,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/hy4": {
+      "max_input_tokens": 983040,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/hy4-flash-free": {
+      "max_input_tokens": 983040,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/iceman-free": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "opencode/kimi-k3": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 1048576,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/kimi-k3.1-pro": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 1048576,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/kimi-k3.1-pro-fast": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 1048576,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/mimo-v2.6-flash-free": {
+      "max_input_tokens": 200000,
+      "max_output_tokens": 32000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/minimax-m2.5": {
+      "max_input_tokens": 204800,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "opencode/minimax-m2.7": {
+      "max_input_tokens": 204800,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "opencode/minimax-m3": {
+      "max_input_tokens": 512000,
+      "max_output_tokens": 128000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/minimax-m3.1-flash": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 524288,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/mistral-embed": {
+      "max_input_tokens": 8000,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/mistral-large-4": {
+      "max_input_tokens": 524288,
+      "max_output_tokens": 262144,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/muse-ember-1.0": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 270000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/muse-ember-1.1": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 270000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/muse-ember-1.1-free": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 270000,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/muse-spark-1.2": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/muse-spark-1.3": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/muse-wonder-1.0": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/nemotron-3.5-lightning-free": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": 262144,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": false
+    },
+    "opencode/nemotron-3.5-super-vl": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": 262144,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/nemotron-3.5-super-vl-free": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/qwen3-embedding-8b": {
+      "max_input_tokens": 32768,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/qwen3.5-plus": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/qwen3.6-plus": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": 65536,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/qwen3.8-flash": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/qwen3.8-max": {
+      "max_input_tokens": 262144,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/qwen3.8-omni-flash": {
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 131072,
+      "litellm_provider": "opencode",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "opencode/text-embedding-3-large": {
+      "max_input_tokens": 8192,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/text-embedding-3-small": {
+      "max_input_tokens": 8192,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/voyage-4": {
+      "max_input_tokens": 32000,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/voyage-code-4": {
+      "max_input_tokens": 32000,
+      "max_output_tokens": null,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/whisper-large-v3": {
+      "max_input_tokens": 448,
+      "max_output_tokens": 448,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode/whisper-large-v3-turbo": {
+      "max_input_tokens": 448,
+      "max_output_tokens": 448,
+      "litellm_provider": "opencode",
+      "supports_function_calling": false,
+      "supports_vision": false
+    },
+    "opencode_go/kimi-k3.2-flash": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 1048576,
+      "litellm_provider": "opencode_go",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "fireworks_ai/accounts/fireworks/models/glm-5p4": {
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 128000,
+      "litellm_provider": "fireworks_ai",
+      "supports_function_calling": true,
+      "supports_vision": true
+    },
+    "fireworks_ai/accounts/fireworks/models/hy4p1-flash": {
+      "max_input_tokens": 524288,
+      "max_output_tokens": null,
+      "litellm_provider": "fireworks_ai",
       "supports_function_calling": true,
       "supports_vision": true
     }
